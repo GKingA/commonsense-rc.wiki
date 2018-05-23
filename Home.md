@@ -20,3 +20,14 @@ There is a rest-api service that helped me with the graph construction. The endp
 * http://hlt.bme.hu/4lang/abstract
 # My work
 I studied the commonsense-rc system and added new features to it. Namely I integrated asymmetric word-level 4lang similarities and asymmetric passage-level 4lang similarities.
+The passage-level 4lang similarities are calculated using the edge overlaps. The original method can be found here: https://github.com/recski/semantic_parsing_szte_bme/blob/master/nli_baselines/Adam/utils.py
+For the word-level 4lang similarities I modified the method to account for not just the edge but the vertex matches as well.
+**Results with the default endpoint**
+* With the conceptnet:
+* Without the conceptnet:
+**Results with the expand endpoint**
+* With the conceptnet:
+* Without the conceptnet:
+**Results with the abstract endpoint**
+* With the conceptnet:
+* Without the conceptnet:
