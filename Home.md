@@ -1,6 +1,8 @@
 # Task description
 ## Commonsense machine comprehension
-Machine comprehension is the task of 
+Machine comprehension is the task of
+## My Task
+My task for the semester was to understand the commonsense-rc (see below) system and add new features to it, to try to improve the results. For this purpose I've learned about 4lang representations of linguistic units and used it to integrate the new features into the system.
 # Commonsense-rc
 The commonsense-rc is the system developed by Liang Wang for the https://competitions.codalab.org/competitions/17184 competition. The system had 83.95% max dev accuracy with extra pretraining and 82.6364% without that.
 The system expects preprocessed data as its input. These data are:
@@ -10,6 +12,7 @@ The system expects preprocessed data as its input. These data are:
 * word-level embedding
 The system is a neural network that consist of multiple layers.
 ![Commonsense-rc](https://github.com/intfloat/commonsense-rc/blob/master/image/TriAN.jpg)
+
 First there are embedding layers for the pos, ner, rel and word embeddings. The output of the word go into so called sequence attention layers in pairs. Then the pos, ner, rel and sequence attention outputs go in selectively three RNN layers which go into self attention. The output of the network is the truthfulness of the answer.
 # 4lang
 4lang representation of any linguistic unit is a graph constructed from the dictionary definition of the word(s) and the relationship between the words.
@@ -22,12 +25,15 @@ There is a rest-api service that helped me with the graph construction. The endp
 I studied the commonsense-rc system and added new features to it. Namely I integrated asymmetric word-level 4lang similarities and asymmetric passage-level 4lang similarities.
 The passage-level 4lang similarities are calculated using the edge overlaps. The original method can be found here: https://github.com/recski/semantic_parsing_szte_bme/blob/master/nli_baselines/Adam/utils.py
 For the word-level 4lang similarities I modified the method to account for not just the edge but the vertex matches as well.
+
 **Results with the default endpoint**
 * With the conceptnet:
 * Without the conceptnet:
+
 **Results with the expand endpoint**
 * With the conceptnet:
 * Without the conceptnet:
+
 **Results with the abstract endpoint**
 * With the conceptnet:
 * Without the conceptnet:
