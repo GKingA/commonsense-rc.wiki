@@ -1,6 +1,6 @@
 # Task description
 ## Commonsense machine comprehension
-Machine comprehension is the task of
+Machine comprehension is the task of deciding which answer is correct for a question given a passage and doing all this with computers. Commonsense in this context means that a question may not be directly linked to the passage, but anyone would know the answer to it by common sense.
 ## My Task
 My task for the semester was to understand the commonsense-rc (see below) system and add new features to it, to try to improve the results. For this purpose I've learned about 4lang representations of linguistic units and used it to integrate the new features into the system.
 # Commonsense-rc
@@ -27,13 +27,13 @@ The passage-level 4lang similarities are calculated using the edge overlaps. The
 For the word-level 4lang similarities I modified the method to account for not just the edge but the vertex matches as well.
 
 **Results with the default endpoint**
-* With the conceptnet:
-* Without the conceptnet:
+* With the conceptnet: 82.9908%
+* Without the conceptnet: 82.849%
 
 **Results with the expand endpoint**
-* With the conceptnet:
-* Without the conceptnet:
+* With the conceptnet: 83.2034%
+* Without the conceptnet: 82.8490%
 
 **Results with the abstract endpoint**
-* With the conceptnet:
-* Without the conceptnet:
+* With the conceptnet: 82.8490%
+* Without the conceptnet: 82.3529%
